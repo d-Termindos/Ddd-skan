@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KinectScan</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_studio">3D Studio</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_setup">1520 Setup</string>
+    <string name="kinect_hero_description">Xbox One Kinect Model 1520 projecting volumetric depth scan onto 3D print bed</string>
+    <string name="action_refresh_usb">Scan USB Bus</string>
+    <string name="action_request_usb_permission">Grant USB Access</string>
+    <string name="action_capture_kinect">Capture Depth Frame</string>
+    <string name="action_import_file">Import Scan / Depth</string>
+    <string name="action_export_stl">Export STL (3D Print)</string>
+    <string name="action_export_obj">Export OBJ</string>
+    <string name="action_share_stl">Share STL</string>
+</resources>

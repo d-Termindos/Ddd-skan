@@ -1,0 +1,6 @@
+{
+  "name": "KinectScan",
+  "description": "Xbox One Kinect Model 1520 3D scanner and watertight STL/OBJ mesh studio for 3D printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

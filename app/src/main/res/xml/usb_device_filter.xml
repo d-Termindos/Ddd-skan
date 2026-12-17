@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- USB Device Filter for Xbox One Kinect Sensor (Model 1520 / Kinect v2) -->
+<!-- Microsoft Corp VID = 0x045E (1118) -->
+<!-- PID 0x02C4 (708) = Kinect v2 Sensor (USB 3.0 Bulk/Isoch) -->
+<!-- PID 0x02D8 (728) = Kinect v2 Sensor Audio/Hub -->
+<!-- PID 0x02D9 (729) = Kinect v2 Composite Sensor -->
+<resources>
+    <usb-device vendor-id="1118" product-id="708" />
+    <usb-device vendor-id="1118" product-id="728" />
+    <usb-device vendor-id="1118" product-id="729" />
+</resources>
